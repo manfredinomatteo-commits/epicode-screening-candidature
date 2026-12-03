@@ -2,7 +2,7 @@
 
 Project Work finale – Master EPICODE AI Automation · Matteo Manfredino
 
-🎥 **Video e materiali:** [cartella Google Drive](INCOLLA_QUI_IL_LINK_DRIVE)
+🎥 **Video e materiali:** [cartella Google Drive](https://drive.google.com/drive/folders/1OVuwnQcEPQfpmBplwc1e6_x0CMIEPyDR)
 
 ## Il problema
 Per ogni posizione aperta arrivano decine di candidature che un recruiter deve leggere a mano e confrontare con i requisiti: lavoro lento, ripetitivo e poco uniforme, mentre il candidato aspetta un riscontro.
